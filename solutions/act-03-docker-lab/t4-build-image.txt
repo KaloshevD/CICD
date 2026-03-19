@@ -1,0 +1,114 @@
+PS C:\Users\kalos\OneDrive\Desktop\Kontinuirana isporaka i integracija\solutions\act-02-docker-understanding> docker build -t docker-lab-nginx:v1 .
+[+] Building 18.1s (7/7) FINISHED                                                                                                  docker:desktop-linux
+ => [internal] load build definition from Dockerfile                                                                                               0.0s
+ => => transferring dockerfile: 134B                                                                                                               0.0s
+ => [internal] load metadata for docker.io/library/nginx:alpine                                                                                    2.9s
+ => [auth] library/nginx:pull token for registry-1.docker.io                                                                                       0.0s
+ => [internal] load .dockerignore                                                                                                                  0.0s
+ => => transferring context: 2B                                                                                                                    0.0s
+ => [1/2] FROM docker.io/library/nginx:alpine@sha256:f46cb72c7df02710e693e863a983ac42f6a9579058a59a35f1ae36c9958e4ce0                             14.5s
+ => => resolve docker.io/library/nginx:alpine@sha256:f46cb72c7df02710e693e863a983ac42f6a9579058a59a35f1ae36c9958e4ce0                              0.0s
+ => => sha256:c24026275c332ec39b54c7094c7ce6d97b0dde17bb91e53b4b2d7dd88da7d8f0 20.25MB / 20.25MB                                                  11.7s
+ => => sha256:c32126d2b96c212b17a4fa8384c2aaf3e3418d4b2988c303df255de884a2a73a 1.40kB / 1.40kB                                                     0.9s
+ => => sha256:1f25242adbdb4bf04c16ac9fbe5385a46cf0f1fbee7d8e7945ef342b794d1bf1 1.21kB / 1.21kB                                                     1.2s
+ => => sha256:e19aff8f2cce9241a3cbb1f501d16d9d76b7f22e7b544f4e373d8b22496bfcaf 952B / 952B                                                         1.2s
+ => => sha256:1549d7aec9620db68aa7a5ea05aa08590d8f46598bb4b4e0e356753b44c694d4 403B / 403B                                                         0.6s 
+ => => sha256:593488f95c358628770935110ccf26bd7b3aba382b10126980e630a6dd2757fc 626B / 626B                                                         0.6s 
+ => => sha256:d2a46166eee6d30856269bbf4ad826481d04dd4108aca73e3e974fab7fdb6dad 1.87MB / 1.87MB                                                     5.5s 
+ => => sha256:589002ba0eaed121a1dbf42f6648f29e5be55d5c8a6ee0f8eaa0285cc21ac153 3.86MB / 3.86MB                                                    12.1s 
+ => => extracting sha256:589002ba0eaed121a1dbf42f6648f29e5be55d5c8a6ee0f8eaa0285cc21ac153                                                          0.1s 
+ => => extracting sha256:d2a46166eee6d30856269bbf4ad826481d04dd4108aca73e3e974fab7fdb6dad                                                          0.1s 
+ => => extracting sha256:593488f95c358628770935110ccf26bd7b3aba382b10126980e630a6dd2757fc                                                          0.0s 
+ => => extracting sha256:e19aff8f2cce9241a3cbb1f501d16d9d76b7f22e7b544f4e373d8b22496bfcaf                                                          0.0s 
+ => => extracting sha256:1549d7aec9620db68aa7a5ea05aa08590d8f46598bb4b4e0e356753b44c694d4                                                          0.0s 
+ => => extracting sha256:1f25242adbdb4bf04c16ac9fbe5385a46cf0f1fbee7d8e7945ef342b794d1bf1                                                          0.0s 
+ => => extracting sha256:c32126d2b96c212b17a4fa8384c2aaf3e3418d4b2988c303df255de884a2a73a                                                          0.0s 
+ => => extracting sha256:c24026275c332ec39b54c7094c7ce6d97b0dde17bb91e53b4b2d7dd88da7d8f0                                                          0.4s 
+ => [2/2] RUN echo "Hello from Docker Lab" > /usr/share/nginx/html/index.html                                                                      0.3s 
+ => exporting to image                                                                                                                             0.2s 
+ => => exporting layers                                                                                                                            0.1s 
+ => => exporting manifest sha256:e3a9ac0c8dbee7a6cba6cd272efed28afb54c66e3d91778142c943f9f19a1c33                                                  0.0s 
+ => => exporting config sha256:485c2ae31065053ed942bc601e5981f137f25354ece0e83fa198e82992edeed1                                                    0.0s 
+ => => exporting attestation manifest sha256:913e52a7fa547600786cb53dfa86b7fa93321966b0d2f13e87007366564d997c                                      0.0s 
+ => => exporting manifest list sha256:fe351fe56777f2a6c1f6148516c30dcdca9f0f5541653f7344d46819027cf9cc                                             0.0s 
+ => => naming to docker.io/library/docker-lab-nginx:v1                                                                                             0.0s 
+ => => unpacking to docker.io/library/docker-lab-nginx:v1                                                                                          0.0s 
+PS C:\Users\kalos\OneDrive\Desktop\Kontinuirana isporaka i integracija\solutions\act-02-docker-understanding> docker images
+                                                                                                                                    i Info →   U  In Use
+IMAGE                 ID             DISK USAGE   CONTENT SIZE   EXTRA
+docker-lab-nginx:v1   fe351fe56777       92.6MB           26MB
+nginx:latest          bc45d248c4e1        240MB         65.8MB
+ubuntu:22.04          3ba65aa20f86        119MB         31.5MB    U 
+ubuntu:latest         d1e2e92c075e        119MB         31.7MB    U 
+PS C:\Users\kalos\OneDrive\Desktop\Kontinuirana isporaka i integracija\solutions\act-02-docker-understanding> mkdir docker-lab
+
+
+    Directory: C:\Users\kalos\OneDrive\Desktop\Kontinuirana isporaka i integracija\solutions\act-02-docker-understanding
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----         3/13/2026   1:06 PM                docker-lab
+
+
+PS C:\Users\kalos\OneDrive\Desktop\Kontinuirana isporaka i integracija\solutions\act-02-docker-understanding> cd ..
+PS C:\Users\kalos\OneDrive\Desktop\Kontinuirana isporaka i integracija\solutions> ls .\act-03-docker-lab\
+
+
+    Directory: C:\Users\kalos\OneDrive\Desktop\Kontinuirana isporaka i integracija\solutions\act-03-docker-lab
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---l         3/13/2026  12:44 PM           1135 t1-run-container.txt
+-a---l         3/13/2026   1:00 PM           1756 t2-container-management.txt
+-a---l         3/13/2026   1:03 PM           2255 t3-images.txt
+-a---l         3/13/2026   1:04 PM              0 t4-build-image.txt
+
+
+PS C:\Users\kalos\OneDrive\Desktop\Kontinuirana isporaka i integracija\solutions> cd .\act-03-docker-lab\
+PS C:\Users\kalos\OneDrive\Desktop\Kontinuirana isporaka i integracija\solutions\act-03-docker-lab> mkdir docker_lab
+
+
+    Directory: C:\Users\kalos\OneDrive\Desktop\Kontinuirana isporaka i integracija\solutions\act-03-docker-lab
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----         3/13/2026   1:08 PM                docker_lab
+
+
+PS C:\Users\kalos\OneDrive\Desktop\Kontinuirana isporaka i integracija\solutions\act-03-docker-lab> cd .\docker_lab\
+PS C:\Users\kalos\OneDrive\Desktop\Kontinuirana isporaka i integracija\solutions\act-03-docker-lab\docker_lab> docker build -t docker-lab-nginx:v1 .    
+[+] Building 0.1s (1/1) FINISHED                                                                                                   docker:desktop-linux 
+ => [internal] load build definition from Dockerfile                                                                                               0.0s 
+ => => transferring dockerfile: 2B                                                                                                                 0.0s 
+ERROR: failed to build: failed to solve: failed to read dockerfile: open Dockerfile: no such file or directory
+PS C:\Users\kalos\OneDrive\Desktop\Kontinuirana isporaka i integracija\solutions\act-03-docker-lab\docker_lab> docker build -t docker-lab-nginx:v1 .
+[+] Building 1.6s (7/7) FINISHED                                                                                                   docker:desktop-linux
+ => [internal] load build definition from Dockerfile                                                                                               0.0s
+ => => transferring dockerfile: 134B                                                                                                               0.0s 
+ => [internal] load metadata for docker.io/library/nginx:alpine                                                                                    1.3s 
+ => [auth] library/nginx:pull token for registry-1.docker.io                                                                                       0.0s 
+ => [internal] load .dockerignore                                                                                                                  0.0s
+ => => transferring context: 2B                                                                                                                    0.0s 
+ => [1/2] FROM docker.io/library/nginx:alpine@sha256:f46cb72c7df02710e693e863a983ac42f6a9579058a59a35f1ae36c9958e4ce0                              0.0s 
+ => => resolve docker.io/library/nginx:alpine@sha256:f46cb72c7df02710e693e863a983ac42f6a9579058a59a35f1ae36c9958e4ce0                              0.0s 
+ => CACHED [2/2] RUN echo "Hello from Docker Lab" > /usr/share/nginx/html/index.html                                                               0.0s 
+ => exporting to image                                                                                                                             0.1s 
+ => => exporting layers                                                                                                                            0.0s 
+ => => exporting manifest sha256:e3a9ac0c8dbee7a6cba6cd272efed28afb54c66e3d91778142c943f9f19a1c33                                                  0.0s
+ => => exporting config sha256:485c2ae31065053ed942bc601e5981f137f25354ece0e83fa198e82992edeed1                                                    0.0s 
+ => => exporting attestation manifest sha256:d45f56fbf3a7fc62ac30071f5becf7a03b8719f8530399b1b1b21ea937307557                                      0.0s 
+ => => exporting manifest list sha256:88606af1b189c6a06d49818c9b6c9e78d8d667e361638a22e08b6bf641fdde53                                             0.0s 
+ => => naming to docker.io/library/docker-lab-nginx:v1                                                                                             0.0s 
+ => => unpacking to docker.io/library/docker-lab-nginx:v1                                                                                          0.0s 
+PS C:\Users\kalos\OneDrive\Desktop\Kontinuirana isporaka i integracija\solutions\act-03-docker-lab\docker_lab> docker images
+                                                                                                                                    i Info →   U  In Use
+IMAGE                 ID             DISK USAGE   CONTENT SIZE   EXTRA
+docker-lab-nginx:v1   88606af1b189       92.6MB           26MB
+nginx:latest          bc45d248c4e1        240MB         65.8MB
+ubuntu:22.04          3ba65aa20f86        119MB         31.5MB    U 
+ubuntu:latest         d1e2e92c075e        119MB         31.7MB    U 
+
+this is my entire terminal output, i had some slight trouble i forgot to move the dockerfile that i orgnially created into act3 dockerlab/ docker-lab folder, but i managed to figure it out and completed all the tasks.

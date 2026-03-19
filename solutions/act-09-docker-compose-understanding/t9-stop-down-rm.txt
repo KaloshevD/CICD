@@ -1,0 +1,19 @@
+PS C:\Users\kalos\OneDrive\Desktop\Kontinuirana isporaka i integracija\solutions> docker compose stop 
+time="2026-03-19T17:28:10+01:00" level=warning msg="C:\\Users\\kalos\\OneDrive\\Desktop\\Kontinuirana isporaka i integracija\\solutions\\docker-compose.yml: the attribute `version` is obsolete, it will be ignored, please remove it to avoid potential confusion"
+[+] stop 2/2
+ ✔ Container solutions-redis-1 Stopped                                                                                                              0.7s
+ ✔ Container solutions-web-1   Stopped                                                                                                              0.6s
+PS C:\Users\kalos\OneDrive\Desktop\Kontinuirana isporaka i integracija\solutions> docker compose ps
+time="2026-03-19T17:28:17+01:00" level=warning msg="C:\\Users\\kalos\\OneDrive\\Desktop\\Kontinuirana isporaka i integracija\\solutions\\docker-compose.yml: the attribute `version` is obsolete, it will be ignored, please remove it to avoid potential confusion"
+NAME      IMAGE     COMMAND   SERVICE   CREATED   STATUS    PORTS
+PS C:\Users\kalos\OneDrive\Desktop\Kontinuirana isporaka i integracija\solutions> docker compose rm -f
+time="2026-03-19T17:31:13+01:00" level=warning msg="C:\\Users\\kalos\\OneDrive\\Desktop\\Kontinuirana isporaka i integracija\\solutions\\docker-compose.yml: the attribute `version` is obsolete, it will be ignored, please remove it to avoid potential confusion"
+Going to remove solutions-web-1, solutions-redis-1
+[+] remove 2/2
+ ✔ Container solutions-redis-1 Removed                                                                                                              0.1s
+ ✔ Container solutions-web-1   Removed                                                                                                              0.1s
+PS C:\Users\kalos\OneDrive\Desktop\Kontinuirana isporaka i integracija\solutions> docker compose down
+time="2026-03-19T17:31:20+01:00" level=warning msg="C:\\Users\\kalos\\OneDrive\\Desktop\\Kontinuirana isporaka i integracija\\solutions\\docker-compose.yml: the attribute `version` is obsolete, it will be ignored, please remove it to avoid potential confusion"
+[+] down 1/1
+ ✔ Network solutions_default Removed                                                                                                                0.3s
+PS C:\Users\kalos\OneDrive\Desktop\Kontinuirana isporaka i integracija\solutions> 

@@ -1,0 +1,140 @@
+1. Command: git init
+Output: Initialized empty Git repository in C:/Users/kalos/OneDrive/Desktop/.git/
+2. Command: echo "blabla" ? README.md and git status
+Output:  On branch master
+
+No commits yet
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        01_-_1.doc
+        01_1.pdf
+        1
+        64x64 widnet.jpg
+        ApplicationMK.zip
+        "A\321\203\320\264\320\270\321\202\320\276\321\200\320\270\321\201\320\272\320\270 \320\262\320\265\320\266\320\261\320\270 1 (1).pdf" 
+        Brave.lnk
+        Brawlhalla.url
+        Counter-Strike 2.url
+        Delphi Cars 2015.R3/
+        Discord.lnk
+        HeaderBlockAppsMK.zip
+        Home.zip
+        IntelliJ IDEA 2023.2.1.lnk
+        JS Skolo 2024/
+        Koncepti bazi/
+        Kontinuirana isporaka i integracija/
+        Laboratory exercise 1 - Functions.pdf
+        Nicepage.lnk
+        Page 1.zip
+        Person 1 - Chrome.lnk
+        PraksaCode/
+        Privacy policy.zip
+        PyGame MIK/
+        README.md
+        SILab2.java
+        Sid Meier's Civilization VI.url
+        Spotify.lnk
+        Terms of use.zip
+        Ubuntu 25.04 (64bit).vdi
+        VAH HOOL auction car .txt
+        Viber.lnk
+        Visual Studio Code.lnk
+        "Wireshark \321\203\320\277\320\260\321\202\321\201\321\202\320\262\320\276.pdf"
+        Wireshark-win64-4.0.10.exe
+        Wireshark_1.pdf
+        bela.png
+        block-7862.zip
+        block-c62f.zip
+        danokUSA 2023-2024/
+        desktop.ini
+        download.png
+        k_aud1_dopolnitelni_zadachi.pdf
+        klientska strana/
+        n2iuj35w.exe
+        pageTemplateZadodaavanje.zip
+        pasos1.jpg
+        pasos2.jpg
+        pygame-1.9.6.code-workspace
+        viber_image_2023-12-17_13-38-05-835.png
+        zpasos.jpg
+        "\320\232\320\260\320\273\320\272\321\203\320\273\321\203\321\201-\320\277\321\200\320\262-\320\272\320\276\320\273\320\276\320\272\320\262\320\270\321\203\320\274-\320\267\320\260\320\264\320\260\321\207\320\270-2021-2022.pdf"
+        "\320\241\321\202\320\276\320\277\320\260\320\275\321\201\320\272\320\260 \320\261\320\260\320\275\320\272\320\260 \320\220\320\224 \320\241\320\272\320\276\320\277\321\230\320\265.pdf"
+        "\320\267\320\260\320\264\320\275\320\260-\320\273\320\270\321\207\320\275\320\260.jpg"
+        "\320\277\321\200\320\265\320\264\320\275\320\260-\320\273\320\270\321\207\320\275\320\260.jpg"
+        "\321\204\320\260\321\230\320\273 4  \320\245\320\225\320\274\320\270\321\230\320\260 \320\260\320\275\321\201\320\265\321\200\321\201.txt"
+
+nothing added to commit but untracked files present (use "git add" to track)
+
+3.Command: git add README.md and git status
+Output: On branch master
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+        new file:   README.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        01_-_1.doc
+        01_1.pdf
+        1
+        64x64 widnet.jpg
+        ApplicationMK.zip
+        "A\321\203\320\264\320\270\321\202\320\276\321\200\320\270\321\201\320\272\320\270 \320\262\320\265\320\266\320\261\320\270 1 (1).pdf" 
+        Brave.lnk
+        Brawlhalla.url
+        Counter-Strike 2.url
+        Delphi Cars 2015.R3/
+        Discord.lnk
+        HeaderBlockAppsMK.zip
+        Home.zip
+        IntelliJ IDEA 2023.2.1.lnk
+        JS Skolo 2024/
+        Koncepti bazi/
+        Kontinuirana isporaka i integracija/
+        Laboratory exercise 1 - Functions.pdf
+        Nicepage.lnk
+        Page 1.zip
+        Person 1 - Chrome.lnk
+        PraksaCode/
+        Privacy policy.zip
+        PyGame MIK/
+        SILab2.java
+        Sid Meier's Civilization VI.url
+        Spotify.lnk
+        Terms of use.zip
+        Ubuntu 25.04 (64bit).vdi
+        VAH HOOL auction car .txt
+        Viber.lnk
+        Visual Studio Code.lnk
+        "Wireshark \321\203\320\277\320\260\321\202\321\201\321\202\320\262\320\276.pdf"
+        Wireshark-win64-4.0.10.exe
+        Wireshark_1.pdf
+        bela.png
+        block-7862.zip
+        block-c62f.zip
+        danokUSA 2023-2024/
+        desktop.ini
+        download.png
+        k_aud1_dopolnitelni_zadachi.pdf
+        klientska strana/
+        n2iuj35w.exe
+        pageTemplateZadodaavanje.zip
+        pasos1.jpg
+        pasos2.jpg
+        pygame-1.9.6.code-workspace
+        viber_image_2023-12-17_13-38-05-835.png
+        zpasos.jpg
+        "\320\232\320\260\320\273\320\272\321\203\320\273\321\203\321\201-\320\277\321\200\320\262-\320\272\320\276\320\273\320\276\320\272\320\262\320\270\321\203\320\274-\320\267\320\260\320\264\320\260\321\207\320\270-2021-2022.pdf"
+        "\320\241\321\202\320\276\320\277\320\260\320\275\321\201\320\272\320\260 \320\261\320\260\320\275\320\272\320\260 \320\220\320\224 \320\241\320\272\320\276\320\277\321\230\320\265.pdf"
+        "\320\267\320\260\320\264\320\275\320\260-\320\273\320\270\321\207\320\275\320\260.jpg"
+        "\320\277\321\200\320\265\320\264\320\275\320\260-\320\273\320\270\321\207\320\275\320\260.jpg"
+        "\321\204\320\260\321\230\320\273 4  \320\245\320\225\320\274\320\270\321\230\320\260 \320\260\320\275\321\201\320\265\321\200\321\201.txt"
+4. Command: git commit -m "Initial commit"
+Output: [master (root-commit) 6237b8f] Initial commit
+         1 file changed, 0 insertions(+), 0 deletions(-)
+        create mode 100644 README.md
+5. Command: git log --oneline
+Output: 237b8f (HEAD -> master) Initial commit

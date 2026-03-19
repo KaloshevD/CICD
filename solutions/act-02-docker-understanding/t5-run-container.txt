@@ -1,0 +1,16 @@
+1.  First command is: "docker pull ubuntu"
+    Output of the first command is:
+        Using default tag: latest
+        latest: Pulling from library/ubuntu
+        01d7766a2e4a: Pull complete
+        fd8cda969ed2: Download complete
+        Digest: sha256:d1e2e92c075e5ca139d51a140fff46f84315c0fdce203eab2807c7e495eff4f9
+        Status: Downloaded newer image for ubuntu:latest
+        docker.io/library/ubuntu:latest
+2.  Second command is: "docker run -it ubuntu /bin/bash"
+    Output of the second command is: (a CLI for the container)
+        root@224e3b0a6581:/# 
+3.  Third command is: "docker ps -a"
+    Output of the third command is: 
+        CONTAINER ID   IMAGE     COMMAND       CREATED              STATUS                     PORTS     NAMES
+        224e3b0a6581   ubuntu    "/bin/bash"   About a minute ago   Exited (0) 5 seconds ago             bold_merkle

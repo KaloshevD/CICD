@@ -1,0 +1,4 @@
+PS C:\Users\kalos\OneDrive\Desktop\Kontinuirana isporaka i integracija\solutions\act-01-git-understanding> docker compose version
+Docker Compose version v5.1.0
+PS C:\Users\kalos\OneDrive\Desktop\Kontinuirana isporaka i integracija\solutions\act-01-git-understanding> docker-compose --version
+Docker Compose version v5.1.0

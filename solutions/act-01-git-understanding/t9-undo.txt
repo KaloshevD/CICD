@@ -1,0 +1,36 @@
+Step 1.     Commands: echo "Initial content" > file.txt
+            git add file.txt
+            git commit -m "Wrnog message"
+
+   Output:  [master (root-commit) aeeef50] Wrnog message
+            1 file changed, 0 insertions(+), 0 deletions(-)
+            create mode 100644 file.txt
+
+   Commands: git commit --amend -m "Initial commit"
+
+   Output: [master 7111724] Initial commit
+            Date: Fri Mar 13 10:40:51 2026 +0100
+            1 file changed, 0 insertions(+), 0 deletions(-)
+            create mode 100644 file.txt
+
+Step 2.      Commands: echo "More content" >> file.txt
+             git add file.txt
+             git status -s
+
+    Output:  A file.txt
+
+    Command: git restore --staged file.txt
+             git status -s
+
+    Output: M file.txt
+
+Step 3.      Command: echo "Temporary change" >> file.txt
+             git status -s
+    
+    Output: M file.txt
+
+    Command: git checkout -- file.txt
+             git status
+
+    Output: On branch master
+            nothing to commit, working tree clean

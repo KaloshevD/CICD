@@ -1,0 +1,31 @@
+1. I created a file named Dockerfile through vscode and i added some configuration lines inside it, they are the following:
+# Use Ubuntu as the base image
+FROM ubuntu:latest
+
+# Install curl as an example
+RUN apt-get update && apt-get install -y curl
+
+# Default command when container runs
+CMD ["bash"]
+
+2. Secondly i ran the command docker build -t myimage:v1 and i got the following Output:
+ => [1/2] FROM docker.io/library/ubuntu:latest@sha256:d1e2e92c075e5ca139d51a140fff46f84315c0fdce203eab2807c7e495eff4f9                             0.1s
+ => => resolve docker.io/library/ubuntu:latest@sha256:d1e2e92c075e5ca139d51a140fff46f84315c0fdce203eab2807c7e495eff4f9                             0.0s 
+ => [2/2] RUN apt-get update && apt-get install -y curl                                                                                           18.7s 
+ => exporting to image                                                                                                                             3.2s
+ => => exporting layers                                                                                                                            2.6s
+ => => exporting manifest sha256:e621a68370082479a96a2d974caf0dc1a399ad6e3bd211995d51eebed47d7030                                                  0.0s
+ => => exporting config sha256:7b7e0fe887c8a29723bfdf0001c70f53526fe2be4e7ed81690933e380a03c233                                                    0.0s
+ => => exporting attestation manifest sha256:9e1b58cd33b953c2be965d20a6b6cf8f5f85c1422caee2730ef5db597c656ff8                                      0.0s 
+ => => exporting manifest list sha256:64cdf707c032221268edaac78315461427b2793d5a7410829914f179bcf10102                                             0.0s 
+ => => naming to docker.io/library/myimage:v1                                                                                                      0.0s 
+ => => unpacking to docker.io/library/myimage:v1   
+ 3. Thirdly i ran the docker images command and i got:
+                                                                                                                                i Info →   U  In Use
+IMAGE           ID             DISK USAGE   CONTENT SIZE   EXTRA
+myimage:v1      64cdf707c032        233MB         74.8MB
+ubuntu:latest   d1e2e92c075e        119MB         31.7MB    U 
+
+4. And finally i ran the command docker rmi myimage:v1 and i got:
+Untagged: myimage:v1
+Deleted: sha256:64cdf707c032221268edaac78315461427b2793d5a7410829914f179bcf10102

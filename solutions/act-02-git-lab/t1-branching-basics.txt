@@ -1,0 +1,39 @@
+PS C:\Users\kalos\OneDrive\Desktop\Kontinuirana isporaka i integracija> git init
+Reinitialized existing Git repository in C:/Users/kalos/OneDrive/Desktop/Kontinuirana isporaka i integracija/.git/
+PS C:\Users\kalos\OneDrive\Desktop\Kontinuirana isporaka i integracija> echo "Initial content" > file.txt
+>> git add file.txt
+>> git commit -m "Initial commit on main"
+[master (root-commit) 53516e3] Initial commit on main
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 file.txt
+PS C:\Users\kalos\OneDrive\Desktop\Kontinuirana isporaka i integracija> git branch feature
+PS C:\Users\kalos\OneDrive\Desktop\Kontinuirana isporaka i integracija> git checkout feature
+Switched to branch 'feature'
+PS C:\Users\kalos\OneDrive\Desktop\Kontinuirana isporaka i integracija> echo "Feature work" >> file.txt
+>> git add file.txt
+>> git commit -m "Commit on feature branch"
+[feature 2f6ffe5] Commit on feature branch
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+PS C:\Users\kalos\OneDrive\Desktop\Kontinuirana isporaka i integracija> git checkout main
+error: pathspec 'main' did not match any file(s) known to git
+PS C:\Users\kalos\OneDrive\Desktop\Kontinuirana isporaka i integracija> 
+>> echo "More work on main" >> file.txt
+>> git add file.txt
+>> git commit -m "Second commit on main branch"
+[feature 15979c1] Second commit on main branch
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+PS C:\Users\kalos\OneDrive\Desktop\Kontinuirana isporaka i integracija> git checkout 
+PS C:\Users\kalos\OneDrive\Desktop\Kontinuirana isporaka i integracija> git branch
+* feature
+  master
+PS C:\Users\kalos\OneDrive\Desktop\Kontinuirana isporaka i integracija> git checkout master
+Switched to branch 'master'
+PS C:\Users\kalos\OneDrive\Desktop\Kontinuirana isporaka i integracija> 
+>> echo "More work on main" >> file.txt
+>> git add file.txt
+>> git commit -m "Second commit on main branch"
+[master ba40851] Second commit on main branch
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+PS C:\Users\kalos\OneDrive\Desktop\Kontinuirana isporaka i integracija> git branch
+  feature
+* master

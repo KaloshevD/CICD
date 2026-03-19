@@ -1,0 +1,17 @@
+1. i ran docker pull ubuntu:22.04 and i got: 
+22.04: Pulling from library/ubuntu
+b1cba2e842ca: Pull complete
+8b74a9da3820: Download complete
+Digest: sha256:3ba65aa20f86a0fad9df2b2c259c613df006b2e6d0bfcc8a146afb8c525a9751
+Status: Downloaded newer image for ubuntu:22.04
+docker.io/library/ubuntu:22.04
+2. i ran docker run -it ubuntu:22.04 /bin/bash and i got:
+root@493a37e872fe:/#  (this is a CLI/prompt)
+3. inside the cli i ran ls \ and got 
+bin  boot  dev  etc  home  lib  lib32  lib64  libx32  media  mnt  opt  proc  root  run  sbin  srv  sys  tmp  usr  var
+4. i extied with the command exit out of the container
+5. i ran docker ps -a command and got:
+CONTAINER ID   IMAGE          COMMAND       CREATED              STATUS                        PORTS     NAMES
+493a37e872fe   ubuntu:22.04   "/bin/bash"   About a minute ago   Exited (130) 32 seconds ago             elegant_feynman
+1f547c3cbc3c   ubuntu         "/bin/bash"   17 minutes ago       Exited (130) 17 minutes ago             nifty_pascal
+224e3b0a6581   ubuntu         "/bin/bash"   19 minutes ago       Exited (0) 18 minutes ago               bold_merkle

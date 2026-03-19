@@ -1,0 +1,25 @@
+Command: git --version
+Output of command: git version 2.44.0.windows.1
+
+Command:git config --global user.name
+Output of command: Damjan
+
+
+Command: git config --global user.email
+Output of command: kalosev.damjan@gmail.com
+
+Command: git config --list
+
+Output of command:
+diff.astextplain.textconv=astextplain
+filter.lfs.clean=git-lfs clean -- %f
+filter.lfs.smudge=git-lfs smudge -- %f
+filter.lfs.process=git-lfs filter-process
+filter.lfs.required=true
+http.sslbackend=openssl
+http.sslcainfo=C:/Program Files/Git/mingw64/etc/ssl/certs/ca-bundle.crt
+core.autocrlf=true
+core.fscache=true
+core.symlinks=false
+core.editor=notepad
+pull.rebase=false

@@ -1,0 +1,32 @@
+PS C:\Users\kalos\OneDrive\Desktop\Kontinuirana isporaka i integracija\solutions\act-02-docker-understanding> docker run --name myubuntu -it ubuntu:22.04 /bin/bash
+root@e610b52c2dc5:/# eixt
+bash: eixt: command not found
+root@e610b52c2dc5:/# exit
+exit
+PS C:\Users\kalos\OneDrive\Desktop\Kontinuirana isporaka i integracija\solutions\act-02-docker-understanding> docker start
+docker: 'docker start' requires at least 1 argument
+
+Usage:  docker start [OPTIONS] CONTAINER [CONTAINER...]
+
+See 'docker start --help' for more information
+PS C:\Users\kalos\OneDrive\Desktop\Kontinuirana isporaka i integracija\solutions\act-02-docker-understanding> docker start myubuntu
+myubuntu
+PS C:\Users\kalos\OneDrive\Desktop\Kontinuirana isporaka i integracija\solutions\act-02-docker-understanding> docker attach myubuntu
+root@e610b52c2dc5:/# ls /
+bin  boot  dev  etc  home  lib  lib32  lib64  libx32  media  mnt  opt  proc  root  run  sbin  srv  sys  tmp  usr  var
+root@e610b52c2dc5:/# exit
+exit
+PS C:\Users\kalos\OneDrive\Desktop\Kontinuirana isporaka i integracija\solutions\act-02-docker-understanding> docker stop myubuntu
+myubuntu
+PS C:\Users\kalos\OneDrive\Desktop\Kontinuirana isporaka i integracija\solutions\act-02-docker-understanding> docker logs myubuntu
+root@e610b52c2dc5:/# eixt
+bash: eixt: command not found
+root@e610b52c2dc5:/# exit
+exit
+root@e610b52c2dc5:/# ls /
+bin  boot  dev  etc  home  lib  lib32  lib64  libx32  media  mnt  opt  proc  root  run  sbin  srv  sys  tmp  usr  var
+root@e610b52c2dc5:/# exit
+exit
+PS C:\Users\kalos\OneDrive\Desktop\Kontinuirana isporaka i integracija\solutions\act-02-docker-understanding> docker run --name myubuntu -it ubuntu:22.04 /bin/bash
+
+This is my entire terminal logs that i entered.

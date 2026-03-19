@@ -1,0 +1,32 @@
+PS C:\Users\kalos\OneDrive\Desktop\Kontinuirana isporaka i integracija\solutions\act-02-docker-understanding> docker pull nginx:latest
+latest: Pulling from library/nginx
+18a071c04bd1: Pull complete
+79697674b897: Pull complete
+75a1d70aee50: Pull complete
+df9da45c1db2: Pull complete
+9eef040df109: Pull complete
+a9d395129dce: Pull complete
+206356c42440: Pull complete
+d99947bc9177: Download complete
+23abb0f9ce55: Download complete
+Digest: sha256:bc45d248c4e1d1709321de61566eb2b64d4f0e32765239d66573666be7f13349
+Status: Downloaded newer image for nginx:latest
+docker.io/library/nginx:latest
+PS C:\Users\kalos\OneDrive\Desktop\Kontinuirana isporaka i integracija\solutions\act-02-docker-understanding> docker images
+                                                                                                                                    i Info →   U  In Use
+IMAGE           ID             DISK USAGE   CONTENT SIZE   EXTRA
+nginx:latest    bc45d248c4e1        240MB         65.8MB
+ubuntu:22.04    3ba65aa20f86        119MB         31.5MB    U 
+ubuntu:latest   d1e2e92c075e        119MB         31.7MB    U 
+PS C:\Users\kalos\OneDrive\Desktop\Kontinuirana isporaka i integracija\solutions\act-02-docker-understanding> docker run -d -p 8080:80 nginx:latest
+8e558ed811d5e69ebf00e7f033c6ea157c99d9b4481ffa59ad89d349775efd25
+PS C:\Users\kalos\OneDrive\Desktop\Kontinuirana isporaka i integracija\solutions\act-02-docker-understanding> docker ps
+CONTAINER ID   IMAGE          COMMAND                  CREATED         STATUS         PORTS                                     NAMES
+8e558ed811d5   nginx:latest   "/docker-entrypoint.…"   9 seconds ago   Up 8 seconds   0.0.0.0:8080->80/tcp, [::]:8080->80/tcp   infallible_zhukovsky    
+PS C:\Users\kalos\OneDrive\Desktop\Kontinuirana isporaka i integracija\solutions\act-02-docker-understanding> docker stop infallible_zhukovsky 
+infallible_zhukovsky
+PS C:\Users\kalos\OneDrive\Desktop\Kontinuirana isporaka i integracija\solutions\act-02-docker-understanding> docker rm infallible_zhukovsky
+infallible_zhukovsky
+PS C:\Users\kalos\OneDrive\Desktop\Kontinuirana isporaka i integracija\solutions\act-02-docker-understanding> 
+
+This is my enitre terminal ouput that i entered
